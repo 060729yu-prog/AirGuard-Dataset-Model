@@ -1,0 +1,32 @@
+{
+  "Persistence": {
+    "val_best_threshold": 60.0,
+    "val_f1": 0.4232,
+    "test_precision": 0.775,
+    "test_recall": 0.5098,
+    "test_f1": 0.6151,
+    "test_f1_at_75": 0.4908,
+    "test_precision_at_75": 0.9373,
+    "test_recall_at_75": 0.3324
+  },
+  "GBDT": {
+    "val_best_threshold": 62.0,
+    "val_f1": 0.4416,
+    "test_precision": 0.78,
+    "test_recall": 0.5531,
+    "test_f1": 0.6472,
+    "test_f1_at_75": 0.5383,
+    "test_precision_at_75": 0.9366,
+    "test_recall_at_75": 0.3777
+  },
+  "PatchTST": {
+    "val_best_threshold": 59.0,
+    "val_f1": 0.4487,
+    "test_precision": 0.6907,
+    "test_recall": 0.619,
+    "test_f1": 0.6529,
+    "test_f1_at_75": 0.5558,
+    "test_precision_at_75": 0.9028,
+    "test_recall_at_75": 0.4014
+  }
+}
