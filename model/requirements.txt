@@ -1,0 +1,9 @@
+# AirGuard 训练 / 评估环境（CPU；实测 Python 3.13 + PyTorch 2.x CPU）
+# 安装：pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.3
+torch>=2.0
+onnx>=1.15
+onnxruntime>=1.16
+matplotlib>=3.8
