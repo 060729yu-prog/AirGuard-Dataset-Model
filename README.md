@@ -38,9 +38,11 @@ AirGuard-Dataset-Model/
     └── metrics/                      评估指标与实验图表
         ├── metrics.json / calibration.json / ablation.json / ensemble.json
         ├── segments.json / practical.json / exceed_lr.json / weather_metrics.json
-        ├── router_metrics.json / preds.npz
+        ├── router_metrics.json
         └── figures/                  实验图（PNG）
 ```
+
+> 说明：逐样本预测归档 `preds.npz` 约 34.7 MB，超过 GitHub 网页端单文件 25 MB 上传限制，因此未放入本仓库；它仍保留在原课程提交包 `04_数据集与模型/experiments/` 中。本仓库保留全部指标 JSON 与实验图表。
 
 ---
 
@@ -114,7 +116,7 @@ forecast = sess.run(None, {"window": window})[0]   # shape: (1, 24, 2)
 
 ## 可复现性与校验
 
-- 评估指标原始文件在 `model/metrics/`；`preds.npz` 保存 6 个模型与融合模型的测试集逐样本预测（48,942 × 24 × 2），可配合原始面板进一步复核误差。
+- 评估指标原始文件与实验图在 `model/metrics/`；逐样本预测 `preds.npz`（约 34.7 MB，超过网页单文件上传上限）保留在原课程提交包中。
 - `CHECKSUMS.sha256` 记录本仓库所有发布文件（除自身）的 SHA-256，可用 `sha256sum -c CHECKSUMS.sha256` 校验（Windows PowerShell 可参考下方片段）。
 - 训练细节、损失函数、对照实验（6 个模型）与 4 组消融见《算法文档》和原项目提交包。
 
